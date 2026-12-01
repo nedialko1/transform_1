@@ -1,0 +1,9 @@
+.git/
+
+# Default ignored files
+__pycache__/
+.pytest_cache/
+.idea/
+*.egg-info/
+.venv/
+
